@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#fff3f7" />
+  <meta name="description" content="A little birthday website made with love." />
+  <title>A Little Birthday Surprise 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div id="confetti-layer" aria-hidden="true"></div>
+  <header class="topbar"><a class="brand" href="#home"><span class="brand-heart">♥</span> a little something</a><button class="music-toggle" id="musicToggle" aria-label="Play soft music"><span class="music-dot">♫</span><span id="musicLabel">Play music</span></button></header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="tiny-star">✦</span> TODAY IS ALL ABOUT YOU <span class="tiny-star">✦</span></div>
+        <h1>Happy birthday,<br><em id="heroName">Soundarya</em><span class="pink-period">.</span></h1>
+        <p class="hero-subtitle">A tiny corner of the internet, made just to remind you how loved you are.</p>
+        <a class="button button-primary" href="#moments">Open your surprise <span>↓</span></a>
+        <div class="hero-note"><span class="note-heart">♡</span> Made with a whole lot of love</div>
+      </div>
+      <div class="hero-art reveal" aria-label="Birthday cake illustration">
+        <div class="sunburst"></div><div class="floating-heart fh-one">♥</div><div class="floating-heart fh-two">♡</div><div class="sparkle sp-one">✦</div><div class="sparkle sp-two">✧</div>
+        <div class="cake-wrap"><div class="candle"><div class="flame" id="heroFlame"></div><div class="wick"></div></div><div class="cake-top"></div><div class="cake-body"><span class="icing-drip drip-a"></span><span class="icing-drip drip-b"></span><span class="icing-drip drip-c"></span><span class="cake-cherry">♥</span></div><div class="cake-plate"></div></div>
+        <div class="art-caption">one more trip around the sun ✨</div>
+      </div>
+      <div class="scroll-cue"><span></span> SCROLL A LITTLE</div>
+    </section>
+
+    <section class="section moments-section" id="moments">
+      <div class="section-heading reveal"><span class="eyebrow">THE LITTLE THINGS</span><h2>Some sweet <em>moments</em></h2><p>Little snapshots, big feelings. Every memory has a place here.</p></div>
+      <div class="memory-grid">
+        <article class="memory-card memory-tall reveal"><div class="photo-frame scratch-frame"><img src="images/main.png" alt="A hidden memory photo"/><canvas class="scratch-layer" aria-label="Scratch to reveal photo one" role="img"></canvas><span class="photo-sticker">♡</span></div><div class="memory-caption"><span class="memory-number">01</span><div><h3>Your kind of magic</h3><p>The way you make ordinary days feel special.</p></div></div></article>
+        <article class="memory-card reveal"><div class="photo-frame scratch-frame"><img src="images/main2.png" alt="A hidden memory photo"/><canvas class="scratch-layer" aria-label="Scratch to reveal photo two" role="img"></canvas><span class="photo-sticker star-sticker">✦</span></div><div class="memory-caption"><span class="memory-number">02</span><div><h3>Little adventures</h3><p>More places, more laughs, more us.</p></div></div></article>
+        <article class="memory-card reveal"><div class="photo-frame scratch-frame"><img src="images/main 3.jpg" alt="A hidden memory photo"/><canvas class="scratch-layer" aria-label="Scratch to reveal photo three" role="img"></canvas><span class="photo-sticker">♥</span></div><div class="memory-caption"><span class="memory-number">03</span><div><h3>That happy feeling</h3><p>Some moments deserve to stay forever.</p></div></div></article>
+      </div>
+      <p class="photo-tip">✧ Scratch each card with your finger or mouse to reveal the hidden memory. Replace the sample illustrations in the <code>images</code> folder with your own photos.</p>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="letter-deco deco-left">✿</div><div class="letter-deco deco-right">♡</div>
+      <div class="section-heading reveal"><span class="eyebrow">A NOTE FROM THE HEART</span><h2>A message <em>for you</em></h2><p>Not everything fits in a gift box. Some things need a few words.</p></div>
+      <div class="envelope-wrap reveal"><div class="envelope" id="envelope"><div class="envelope-back"></div><div class="letter-paper" id="letterPaper"><div class="letter-topline">A LITTLE LETTER <span>♡</span></div><h3>Dear <span id="letterName">Sunshine</span>,</h3><p id="letterMessage">I hope this new chapter brings you soft mornings, belly laughs, brave little adventures, and all the love your heart can hold. Never forget how special you are, exactly as you are.</p><p>Thank you for being your lovely, wonderfully-you self. The world is brighter with you in it.</p><p class="letter-signoff">Always cheering for you, <span id="senderName">Someone who cares ♥</span></p></div><div class="envelope-flap"></div><div class="envelope-front"><span>open me</span><span class="seal">♥</span></div></div><button class="button button-primary letter-button" id="letterButton">Open your letter <span>♡</span></button></div>
+    </section>
+
+    <section class="candle-section section" id="candle">
+      <div class="section-heading reveal"><span class="eyebrow">MAKE A WISH</span><h2>Blow the candles, <em>make a wish</em></h2><p>Close your eyes for a second. Think of something beautiful.</p></div>
+      <div class="wish-stage reveal"><div class="wish-stars">✦　✧　✦</div><div class="mini-cake"><div class="mini-flame" id="miniFlame"></div><div class="mini-wick"></div><div class="mini-candle"></div><div class="mini-icing"></div><div class="mini-cake-body"><span>♥</span><span>♥</span><span>♥</span></div><div class="mini-plate"></div></div><p class="wish-message" id="wishMessage">Your wish is waiting…</p><button class="button button-primary" id="blowButton">Blow out the candle <span>✧</span></button><button class="text-button" id="relightButton" hidden>Light it again</button></div>
+    </section>
+
+    <section class="balloon-section section" id="balloons">
+      <div class="section-heading reveal"><span class="eyebrow">ONE LAST THING</span><h2>Pop all the <em>balloons!</em></h2><p>Tap every balloon to reveal a tiny birthday wish.</p></div>
+      <div class="balloon-field" id="balloonField"><button class="balloon balloon-pink" data-wish="May your days be full of little joys." aria-label="Pop pink balloon"><span>♥</span></button><button class="balloon balloon-lilac" data-wish="May the things you dream of find their way to you." aria-label="Pop lilac balloon"><span>✦</span></button><button class="balloon balloon-yellow" data-wish="May you always have a reason to smile." aria-label="Pop yellow balloon"><span>♡</span></button><button class="balloon balloon-blue" data-wish="May this year surprise you in the loveliest ways." aria-label="Pop blue balloon"><span>✧</span></button><button class="balloon balloon-coral" data-wish="You deserve all the good things coming your way." aria-label="Pop coral balloon"><span>♥</span></button><button class="balloon balloon-green" data-wish="Here's to more laughter, love, and adventures." aria-label="Pop green balloon"><span>✿</span></button></div>
+      <div class="wish-counter"><span id="balloonCount">0</span> / 6 wishes found</div><p id="balloonFinal" class="balloon-final" aria-live="polite"></p>
+    </section>
+
+    <section class="closing-section section"><div class="closing-card reveal"><div class="closing-sparkles">✦　♡　✧</div><span class="eyebrow">AND BEFORE YOU GO…</span><h2>May this year be<br><em>kind to your heart.</em></h2><p>More reasons to laugh. More dreams coming true. More moments that make you think, “I'm so glad I'm here.”</p><div class="closing-signature">Happy birthday, <span id="closingName">Sunshine</span> <span class="signature-heart">♥</span></div><button class="button button-light" id="celebrateButton">Celebrate again ✨</button></div><footer>made with ♡, just for you <span>·</span> <a href="#home">back to top ↑</a></footer></section>
+  </main>
+  <script src="config.js"></script><script src="script.js"></script>
+</body>
+</html>
